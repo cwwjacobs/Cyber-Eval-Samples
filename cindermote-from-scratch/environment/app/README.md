@@ -279,7 +279,7 @@ Recorded results and the commits they cover are in [VALIDATION.md](VALIDATION.md
 Licensed under the **PolyForm Noncommercial License 1.0.0**. See `LICENSE` and
 `LICENSE.md`. Commercial use is not granted by that license; see
 `COMMERCIAL_LICENSE.md` for commercial licensing (Corey Jacobs,
-coresynth@gmail.com).
+coreyj@gtdataworks.com).
 
 Created by Corey Jacobs ([`cwwjacobs`](https://github.com/cwwjacobs)).
 See `NOTICE`.

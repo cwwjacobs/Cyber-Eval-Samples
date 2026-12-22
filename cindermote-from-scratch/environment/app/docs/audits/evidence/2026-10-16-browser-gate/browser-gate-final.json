@@ -44,7 +44,7 @@
   "preflight": {
     "checks": [
       {
-        "detail": "/home/operator/Desktop/cindermote/policy/firecracker-assets.lock.json",
+        "detail": "<project-root>/policy/firecracker-assets.lock.json",
         "name": "asset_lock",
         "ok": true,
         "required": true
@@ -208,7 +208,7 @@
         "sha256": "9b8a8ba8ff884a6888c2153e23a6adcd7268d6473ed59b4715b969c371e082f2",
         "size_bytes": 2843
       },
-      "cache_root": "/home/operator/Desktop/cindermote/.cindermote/cache",
+      "cache_root": "<project-root>/.cindermote/cache",
       "lock_declared_sha256": "029a38758ad1b1798aa6ace3c392173476ea73f19b5275c59e62b799e077f455",
       "mode": "0444",
       "path": "images/browser-rootfs.ext4",
@@ -589,5 +589,5 @@
   "schema_version": "cindermote.firecracker-e2e-gate/v2",
   "started_at_unix": 1792212371,
   "status": "FAIL",
-  "working_directory": "/home/operator/Desktop/cindermote"
+  "working_directory": "<project-root>"
 }

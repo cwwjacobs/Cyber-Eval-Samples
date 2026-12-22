@@ -1,7 +1,7 @@
 # 2026-10-16 audit evidence
 
-This is a selected, byte-for-byte copy of the local audit's receipts, traces,
-console results, and verifier outputs. `SHA256SUMS` indexes all 37 original copied
+This public copy contains selected local audit receipts, traces,
+console results, and verifier outputs. `SHA256SUMS` indexes the 37 public
 files plus the archived v1.3 policy (38 files total). The
 [audit report](../../2026-10-16-security-audit.md) explains the findings and fixes;
 [VALIDATION.md](../../../../VALIDATION.md) records the
@@ -48,8 +48,7 @@ python3 ../../../../scripts/verify-incident-gate-evidence.py \
 ```
 
 `hotcell-policy-v1.3.json` was added during the v1.4 migration as an exact copy
-of the policy used by these runs. The original 37 checksum entries and all
-retained receipts, manifests, reports, and verifier outputs are unchanged.
+of the policy used by these runs. The public checksum list covers the archived policy and the 37 distributed files.
 v1.4 only aligns the Firecracker declaration with agent-probe's existing routing;
 it does not add central enforcement or new host proof. See
 [policy versions](../../../../policy/README.md).
@@ -59,3 +58,7 @@ signatures allow inspection of the recorded data, but without that key or an
 external attestor they do not independently prove what occurred on the host.
 The controlled-fixture browser gate and a live-provider agent `ALLOW` remain
 unverified. No new release is claimed.
+
+## Public copy
+
+Local workstation paths in this public copy use `<project-root>`. The accompanying checksum list covers these distributed files. Original run metadata and any embedded source hashes describe the historical execution.

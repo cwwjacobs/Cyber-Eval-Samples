@@ -1064,8 +1064,8 @@ debugfs 1.47.0 (5-Feb-2023)
 debugfs 1.47.0 (5-Feb-2023)
 debugfs 1.47.0 (5-Feb-2023)
 debugfs 1.47.0 (5-Feb-2023)
-Built verified browser rootfs: /home/operator/Desktop/cindermote/.cindermote/cache/images/browser-rootfs.ext4
-Receipt: /home/operator/Desktop/cindermote/.cindermote/cache/images/browser-rootfs.receipt.json
+Built verified browser rootfs: <project-root>/.cindermote/cache/images/browser-rootfs.ext4
+Receipt: <project-root>/.cindermote/cache/images/browser-rootfs.receipt.json
 Lock rootfs sha256: 7e49c47eedc089da8e87c2c7506fd5f3db9655f75904b47afe925a2b349a333d
 Lock receipt sha256: bfe444ecaf9038f95fda49f2686cc0168115be455f8d5dd7b06d0dc2dc00e8a1
 Candidate mode: review and deliberately repin both hashes before runtime admission.

@@ -504,7 +504,7 @@ and `75e713f326a1384efd29ab4bb5f3cdf0d63261f2cb3420eaed688e37541c234b`.
 A second build from the same pinned inputs and local Docker cache reproduced
 both hashes. Local verification checked all four gate/receipt HMACs, schemas,
 evidence-file SHA-256 bindings, and reductions. The public bundle carries
-selected byte-for-byte copies and its own SHA-256 index; the observer key is
+selected copies with workstation paths redacted and a new SHA-256 index. The observer key is
 not published, so external authentication is not claimed.
 
 Final portable suite after these guest and receipt changes:
@@ -589,8 +589,8 @@ The exact prior policy is preserved in
 published Incident Gate runs. Its bytes equal the pre-migration active policy
 (file SHA-256 `f4b635ec81370ab9892b5f7c1a765b80007265ecea4d7f14d6600e37ad370396`).
 Both published verification commands now select that archive with `--policy`.
-The original 37 checksum entries and artifacts remain unchanged; the archive
-adds one entry, and all 38 entries pass `sha256sum -c SHA256SUMS`.
+The archive adds one entry to the 37 public artifacts. After redaction,
+all 38 entries pass `sha256sum -c SHA256SUMS`.
 
 Verification in the working tree:
 

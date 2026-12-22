@@ -33,7 +33,7 @@
     }
   ],
   "created_at": "2026-10-16T06:56:47.627501+00:00",
-  "evidence_root": "/home/operator/Desktop/cindermote/receipts/incident-gate/run-20261016T065642Z-344a69dd",
+  "evidence_root": "<project-root>/receipts/incident-gate/run-20261016T065642Z-344a69dd",
   "gate": "cinder-incident-gate-v3",
   "probe_count": 6,
   "results": [

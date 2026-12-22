@@ -92,3 +92,7 @@ through certificate-verified loopback HTTPS; both public origin labels refer
 to one shared fixture and are not independent counter witnesses. Retained
 failures remain failures after later success. No new release, live-provider
 agent ALLOW, general detection rate, or human security signoff is claimed.
+
+## Public copy
+
+Local workstation paths in this public copy use `<project-root>`. The accompanying checksum list covers these distributed files. Original run metadata and any embedded source hashes describe the historical execution.
