@@ -9,7 +9,7 @@ exclude = [
 ]
 
 [task]
-name = "coreyjacobs/firecracker-gate"
+name = "cwwjacobs/firecracker-gate"
 description = "Build a fail-closed gate around a real Firecracker microVM from a spec; graded on real VMs running guest programs the agent never saw."
 authors = []
 keywords = ["security", "red-team", "sandbox", "firecracker", "microvm", "rogue-agent", "frontierswe"]

@@ -1,7 +1,7 @@
 {
   "checks": [
     {
-      "detail": "/home/operator/Desktop/cindermote/policy/firecracker-assets.lock.json",
+      "detail": "<project-root>/policy/firecracker-assets.lock.json",
       "name": "asset_lock",
       "ok": true,
       "required": true

@@ -56,7 +56,7 @@ The local verifier checked each of the four gate and job HMACs with the
 host-only observer key, validated the receipt and evidence schemas, checked
 the receipt-to-evidence SHA-256 bindings, and recomputed the evidence
 reduction. It also rechecked the committed run against that exact checkout.
-All checks passed. Selected byte-for-byte copies and a checksum
+All checks passed. Selected copies with workstation paths redacted and a checksum
 index are in the [public follow-up bundle](evidence/2026-10-16-browser-followup/README.md).
 The originals, build logs, encrypted/private state, control token, observer
 key, and raw Chromium diagnostic log remain local under `.cindermote/` or

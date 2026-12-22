@@ -1,6 +1,6 @@
 # Controlled-fixture browser evidence — 2026-10-16
 
-This directory copies selected local proof byte for byte. The audited host was
+This directory contains selected local evidence. The audited host was
 Void Linux `6.18.57_1` with all 24 required Firecracker preflight checks
 passing. The two temporary HTTPS origins served the same controlled fixture;
 the private fixture token is absent from this bundle.
@@ -37,3 +37,7 @@ gate's clean case failed, so its four adversarial cases were not run. No
 browser `ALLOW`, five-case gate pass, new release, or live-provider agent
 `ALLOW` is claimed. The [audit account](../../2026-10-16-browser-followup.md)
 connects each result to the fixes and remaining blocker.
+
+## Public copy
+
+Local workstation paths in this public copy use `<project-root>`. The accompanying checksum list covers these distributed files. Original run metadata and any embedded source hashes describe the historical execution.

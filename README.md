@@ -15,3 +15,11 @@ harbor run -p cindermote-from-scratch -a nop
 ```
 
 The Cindermote material inside the task (`environment/app/` and `solution/reference.patch`) is by Corey Jacobs and licensed under the PolyForm Noncommercial License 1.0.0; see `cindermote-from-scratch/environment/app/LICENSE`.
+
+## Reproducing the controls
+
+Use Harbor 0.31.0 with Docker and Buildx. Firecracker Gate requires a Linux host with KVM. Run both the oracle and the no-op control for each task. Both tasks use a separate verifier. If reproducing Cindermote directly in Docker, pass `--init` so that orphaned children are reaped during cleanup.
+
+The oracle is the supplied reference implementation. The no-op submits no implementation. These controls test task packaging and scoring. They provide no estimate of model performance. All reference solutions and tests, including any tests hidden from an agent during a run, are public.
+
+Archived Cindermote logs in this distribution replace the workstation path with `<project-root>`. Each evidence directory has checksums for the public copies. Historical run identifiers and embedded original digests remain unchanged.
